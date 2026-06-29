@@ -1,0 +1,18 @@
+.venv/
+flower/
+__pycache__/
+*.py[cod]
+.DS_Store
+.idea/
+
+data/
+models/
+submissions/
+reports/
+
+# Local scratch notebooks are kept out of the polished repo.
+Flower_Prediction_Colab.ipynb
+Flower_Prediction_TPU.ipynb
+
+.env
+kaggle.json

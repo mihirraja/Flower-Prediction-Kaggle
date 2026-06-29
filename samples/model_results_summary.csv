@@ -1,0 +1,5 @@
+experiment,model,image_size,notes,val_accuracy,val_macro_f1,val_weighted_f1,kaggle_score
+lightweight_baseline,MobileNetV2,192,fast local baseline,,,,
+colab_b0_original,EfficientNetB0,224,gentle fine-tuning with class weighting,0.8707,0.8661,0.8700,
+colab_b0_focused,EfficientNetB0,224,focused training for weak/confused classes,0.8737,0.8665,0.8729,
+best_ensemble,EfficientNetB0 ensemble,224,original + focused weights 0.7/0.3 with TTA 5,0.8731,0.8667,0.8724,0.85769

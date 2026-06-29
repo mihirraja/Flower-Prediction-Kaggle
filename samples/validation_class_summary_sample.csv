@@ -1,0 +1,8 @@
+class,examples,accuracy,avg_confidence,name,most_confused_with,confusion_count,most_confused_with_name
+3,6,0.1667,0.2649,sweet pea,10,1,snapdragon
+38,5,0.4000,0.2442,siam tulip,92,1,pink quill
+2,6,0.5000,0.3573,canterbury bells,75,1,morning glory
+33,6,0.5000,0.4591,cosmos,65,3,osteospermum
+29,32,0.5313,0.5129,sweet william,71,5,azalea
+76,35,1.0000,0.8936,passion flower,-1,0,
+88,28,1.0000,0.8353,cyclamen,-1,0,
